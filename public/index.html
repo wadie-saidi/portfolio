@@ -3,272 +3,309 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Wadie Saidi — Développeur Web Full Stack &amp; Cybersécurité</title>
-<meta name="description" content="Portfolio de Wadie Saidi, développeur web full stack en formation à l'OFPPT Casablanca, certifié Fundamental Cybersecurity Practitioner. Projet Wassel : plateforme de recrutement avec IA." />
-<meta name="theme-color" content="#05070a" />
-<meta property="og:title" content="Wadie Saidi — Développeur Web & Cybersécurité" />
-<meta property="og:description" content="Développeur web full stack · Certified Fundamental Cybersecurity Practitioner · Casablanca" />
+<title>Wadie Saidi — Développeur web &amp; cybersécurité</title>
+<meta name="description" content="Portfolio de Wadie Saidi — développeur web full stack, Certified Fundamental Cybersecurity Practitioner, Casablanca." />
+<meta name="theme-color" content="#f2efe9" />
+<meta property="og:title" content="Wadie Saidi — Développeur web & cybersécurité" />
+<meta property="og:description" content="Web full stack · Certified Fundamental Cybersecurity Practitioner · Casablanca" />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="./assets/styles.css" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1117'/%3E%3Cpath d='M18 20l8 24 6-16 6 16 8-24' fill='none' stroke='%232be49a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312110f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f2efe9' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="glow" id="glow" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"><i></i></div>
 
-<header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Accueil">
-    <span class="brand-mark">WS</span>
-    <span class="brand-text">Wadie Saidi</span>
+<header class="topbar">
+  <a class="mark" href="#top">
+    <span class="mark-dot" aria-hidden="true"></span>
+    Wadie&nbsp;Saidi
   </a>
-  <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
-    <a href="#about">À propos</a>
-    <a href="#skills">Compétences</a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#profil">Profil</a>
+    <a href="#competences">Compétences</a>
     <a href="#parcours">Parcours</a>
     <a href="#projet">Projet</a>
-    <a href="#contact" class="nav-cta">Me contacter</a>
+    <a href="#contact" class="topnav-cta">Contact<span aria-hidden="true">↗</span></a>
   </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
-    <span></span><span></span>
-  </button>
 </header>
 
 <main id="top">
+
   <section class="hero">
-    <canvas id="net" aria-hidden="true"></canvas>
-    <div class="hero-inner">
-      <p class="tag reveal"><span class="dot"></span> Disponible pour un stage · Casablanca</p>
-      <h1 class="hero-title reveal">
-        Je construis des <span class="accent">applications web</span><br />
-        pensées pour être <span class="accent-2">sûres</span>.
+    <p class="rail mono">Portfolio · <span id="year">2026</span> · Casablanca, MA</p>
+
+    <div class="hero-head">
+      <h1 class="display reveal" data-r>
+        <span class="line">Wadie</span>
+        <span class="line line-2"><em>Saidi</em><span class="stamp mono">Disponible<br />pour un stage</span></span>
       </h1>
-      <p class="hero-sub reveal">
-        Je suis <strong>Wadie Saidi</strong>, développeur web full stack en 2<sup>e</sup> année à l'ISFO Casablanca (OFPPT),
-        certifié <strong>Fundamental Cybersecurity Practitioner</strong>. J'aime transformer une idée en produit concret —
-        du schéma de base de données jusqu'à l'interface.
+    </div>
+
+    <div class="hero-body">
+      <div class="hero-left reveal" data-r>
+        <p class="role mono">
+          <span class="role-label">//</span>
+          <span id="typed" aria-hidden="true">Développeur web full stack</span><span class="caret" aria-hidden="true"></span>
+          <span class="sr-only">Développeur web full stack · Certified Cybersecurity Practitioner · Étudiant à l'ISFO Casablanca</span>
+        </p>
+        <p class="lede">
+          J'étudie le développement web à l'ISFO Casablanca et je viens de valider la certification
+          <strong>Fundamental Cybersecurity Practitioner</strong>. Je passe mes journées à écrire du HTML, du CSS,
+          du JavaScript et du PHP — et à me demander ce qui pourrait casser dedans.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="mailto:Wadiesaidi29@gmail.com">Écrire un email <span aria-hidden="true">→</span></a>
+          <a class="btn btn-line" href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <dl class="spec reveal" data-r>
+        <div><dt>Statut</dt><dd>Étudiant · 2<sup>e</sup> année</dd></div>
+        <div><dt>Filière</dt><dd>Développement Digital<br />Web Full Stack</dd></div>
+        <div><dt>École</dt><dd>ISFO Casablanca · OFPPT</dd></div>
+        <div><dt>Certification</dt><dd>Fundamental Cybersecurity<br />Practitioner — 2025/2026</dd></div>
+        <div><dt>Recherche</dt><dd>Stage développeur /<br />cybersécurité</dd></div>
+        <div><dt>Langues</dt><dd>AR · FR · EN · DE · ES</dd></div>
+      </dl>
+    </div>
+
+    <div class="scroll-cue mono" aria-hidden="true"><span></span>Défiler</div>
+  </section>
+
+  <section class="band" id="profil">
+    <div class="sec-head reveal" data-r>
+      <span class="idx mono">01</span>
+      <h2 class="sec-title">Profil</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+
+    <div class="profil">
+      <p class="pull reveal" data-r>
+        Transformer une idée en outil utilisable — puis vérifier qu'il tient debout.
       </p>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="#contact">Travaillons ensemble</a>
-        <a class="btn btn-ghost" href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer">Voir mon GitHub</a>
+      <div class="profil-text reveal" data-r>
+        <p>
+          Je suis en deuxième année de Technicien Spécialisé en Développement Digital, option Web Full Stack,
+          à l'ISFO Casablanca (OFPPT). Mon intérêt principal est l'intelligence artificielle, mais ce qui me
+          motive vraiment, c'est de livrer quelque chose de fini : une base de données modélisée proprement,
+          une interface lisible, un parcours utilisateur sans friction.
+        </p>
+        <p>
+          J'ai conçu <strong>Wassel</strong>, une plateforme de recrutement qui intègre l'IA — mon premier projet
+          mené de bout en bout, du schéma UML jusqu'à l'écran de résultats. En parallèle, la formation
+          <strong>Certified Fundamental Cybersecurity Practitioner</strong> m'a appris à regarder le même code
+          avec un autre œil : entrées non fiables, accès mal cloisonnés, données personnelles laissées traîner.
+        </p>
+        <p class="muted">
+          Sérieux, curieux et toujours prêt à apprendre : je cherche un stage pour mettre mes compétences
+          en pratique au sein d'une équipe.
+        </p>
       </div>
-      <ul class="hero-meta reveal">
-        <li><span>19</span> ans</li>
-        <li><span>2</span> certificats</li>
-        <li><span>5</span> langues</li>
-        <li><span>1</span> plateforme IA lancée</li>
-      </ul>
     </div>
-    <a class="scroll-hint" href="#about" aria-label="Défiler vers le bas"><span></span></a>
   </section>
 
-  <section class="section" id="about">
-    <div class="section-head reveal">
-      <span class="eyebrow">01 — Profil</span>
-      <h2>Curieux, rigoureux, orienté terrain.</h2>
+  <section class="band" id="competences">
+    <div class="sec-head reveal" data-r>
+      <span class="idx mono">02</span>
+      <h2 class="sec-title">Compétences</h2>
+      <span class="rule" aria-hidden="true"></span>
     </div>
-    <div class="about-grid">
-      <div class="about-copy reveal">
-        <p>
-          Étudiant motivé et passionné par l'intelligence artificielle, je suis en 2<sup>e</sup> année de
-          Technicien Spécialisé en Développement Digital, option Web Full Stack, à l'ISFO Casablanca (OFPPT).
-        </p>
-        <p>
-          J'ai conçu <strong>Wassel</strong>, une plateforme de recrutement intégrant l'IA : c'est ma façon de travailler,
-          partir d'un problème réel, modéliser, coder, puis itérer jusqu'à ce que l'outil serve vraiment.
-        </p>
-        <p>
-          En parallèle de mes études, j'ai validé la certification
-          <strong>Certified Fundamental Cybersecurity Practitioner</strong> : je conçois des applications en gardant
-          en tête la validation des entrées, la gestion des accès et la protection des données.
-        </p>
-        <p class="muted">Sérieux, curieux et toujours prêt à apprendre — je cherche un stage pour mettre mes compétences en pratique au sein d'une équipe.</p>
+
+    <div class="table reveal" data-r role="table" aria-label="Compétences">
+      <div class="tr th mono" role="row">
+        <span role="columnheader">Domaine</span>
+        <span role="columnheader">Technologies</span>
+        <span role="columnheader">Niveau</span>
       </div>
-      <aside class="card profile-card reveal">
-        <h3>Fiche express</h3>
-        <dl class="facts">
-          <div><dt>Localisation</dt><dd>Sidi Othmane, Casablanca</dd></div>
-          <div><dt>Formation</dt><dd>TS Développement Digital · Web Full Stack</dd></div>
-          <div><dt>Établissement</dt><dd>ISFO Casablanca · OFPPT</dd></div>
-          <div><dt>Certification</dt><dd>Fundamental Cybersecurity Practitioner</dd></div>
-          <div><dt>Recherche</dt><dd>Stage développeur web / cybersécurité</dd></div>
-        </dl>
-      </aside>
+
+      <div class="tr hover-row" role="row">
+        <span class="td-key" role="cell">Frontend</span>
+        <span class="td-list" role="cell">HTML5 · CSS3 · JavaScript · responsive</span>
+        <span class="td-bar" role="cell"><i style="--v:86%"></i><em class="mono">avancé</em></span>
+      </div>
+
+      <div class="tr hover-row" role="row">
+        <span class="td-key" role="cell">Backend &amp; données</span>
+        <span class="td-list" role="cell">PHP · MySQL · XAMPP · modélisation UML</span>
+        <span class="td-bar" role="cell"><i style="--v:74%"></i><em class="mono">solide</em></span>
+      </div>
+
+      <div class="tr hover-row" role="row">
+        <span class="td-key" role="cell">Cybersécurité</span>
+        <span class="td-list" role="cell">Fundamental Cybersecurity Practitioner · hygiène numérique · bonnes pratiques</span>
+        <span class="td-bar" role="cell"><i style="--v:62%"></i><em class="mono">certifié</em></span>
+      </div>
+
+      <div class="tr hover-row" role="row">
+        <span class="td-key" role="cell">Outils</span>
+        <span class="td-list" role="cell">Git · VS Code · Figma · StarUML · génération de prompts (IA)</span>
+        <span class="td-bar" role="cell"><i style="--v:80%"></i><em class="mono">quotidien</em></span>
+      </div>
     </div>
+
+    <p class="footnote mono reveal" data-r>
+      Niveaux indicatifs, basés sur les projets rendus et les modules validés à l'OFPPT.
+    </p>
   </section>
 
-  <section class="section" id="skills">
-    <div class="section-head reveal">
-      <span class="eyebrow">02 — Compétences</span>
-      <h2>Les outils que j'utilise au quotidien.</h2>
+  <section class="band" id="parcours">
+    <div class="sec-head reveal" data-r>
+      <span class="idx mono">03</span>
+      <h2 class="sec-title">Parcours</h2>
+      <span class="rule" aria-hidden="true"></span>
     </div>
 
-    <div class="skill-groups">
-      <article class="card reveal">
-        <h3><span class="k">Frontend</span></h3>
-        <ul class="chips">
-          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
-        </ul>
-        <div class="bars">
-          <div class="bar"><span>HTML / CSS</span><i style="--v:90%"></i></div>
-          <div class="bar"><span>JavaScript</span><i style="--v:78%"></i></div>
+    <ol class="rows">
+      <li class="row reveal" data-r>
+        <span class="when mono">2026 —<br />en cours</span>
+        <div class="row-main">
+          <h3>TS Développement Digital <span class="tag mono">2<sup>e</sup> année</span></h3>
+          <p class="where">Option Web Full Stack · ISFO Casablanca, OFPPT</p>
+          <p class="desc">Applications web, bases de données relationnelles, architecture et bonnes pratiques de sécurité.</p>
         </div>
-      </article>
+        <span class="row-num mono">01</span>
+      </li>
 
-      <article class="card reveal">
-        <h3><span class="k">Backend &amp; données</span></h3>
-        <ul class="chips">
-          <li>PHP</li><li>MySQL</li><li>XAMPP</li><li>Modélisation UML</li>
-        </ul>
-        <div class="bars">
-          <div class="bar"><span>PHP</span><i style="--v:80%"></i></div>
-          <div class="bar"><span>MySQL</span><i style="--v:74%"></i></div>
+      <li class="row reveal" data-r>
+        <span class="when mono">2025 /<br />2026</span>
+        <div class="row-main">
+          <h3>Certified Fundamental Cybersecurity Practitioner <span class="tag mono">certification</span></h3>
+          <p class="where">Formation qualifiante · ISFO Casablanca, OFPPT</p>
+          <p class="desc">Fondamentaux de la cybersécurité : menaces, hygiène numérique et sécurisation des systèmes.</p>
         </div>
-      </article>
-
-      <article class="card reveal">
-        <h3><span class="k">Cybersécurité</span></h3>
-        <ul class="chips">
-          <li>Fundamental Cybersecurity Practitioner</li>
-          <li>Bonnes pratiques</li>
-          <li>Hygiène numérique</li>
-        </ul>
-        <p class="mini">Certification qualifiante suivie à l'ISFO Casablanca (OFPPT), 2025 / 2026.</p>
-      </article>
-
-      <article class="card reveal">
-        <h3><span class="k">Outils &amp; méthodes</span></h3>
-        <ul class="chips">
-          <li>Git</li><li>VS Code</li><li>Figma</li><li>StarUML</li><li>Génération de prompts (IA)</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="parcours">
-    <div class="section-head reveal">
-      <span class="eyebrow">03 — Parcours</span>
-      <h2>Formation &amp; certifications.</h2>
-    </div>
-
-    <ol class="timeline">
-      <li class="reveal">
-        <span class="when">2026 — en cours</span>
-        <h3>Technicien Spécialisé en Développement Digital</h3>
-        <p class="where">Option Web Full Stack (2<sup>e</sup> année) · ISFO Casablanca, OFPPT</p>
-        <p>Développement d'applications web, bases de données, architecture et bonnes pratiques de sécurité.</p>
+        <span class="row-num mono">02</span>
       </li>
-      <li class="reveal">
-        <span class="when">2025 / 2026</span>
-        <h3>Certified Fundamental Cybersecurity Practitioner</h3>
-        <p class="where">Formation qualifiante · ISFO Casablanca, OFPPT</p>
-        <p>Fondamentaux de la cybersécurité : menaces, hygiène numérique et sécurisation des systèmes.</p>
+
+      <li class="row reveal" data-r>
+        <span class="when mono">2024 /<br />2025</span>
+        <div class="row-main">
+          <h3>TS Développement Digital <span class="tag mono">1<sup>re</sup> année</span></h3>
+          <p class="where">Option Web Full Stack · ISTA Al Hoceima, OFPPT</p>
+          <p class="desc">Bases du développement web : HTML, CSS, PHP, MySQL et algorithmique.</p>
+        </div>
+        <span class="row-num mono">03</span>
       </li>
-      <li class="reveal">
-        <span class="when">2024 / 2025</span>
-        <h3>Technicien Spécialisé en Développement Digital</h3>
-        <p class="where">Option Web Full Stack (1<sup>re</sup> année) · ISTA Al Hoceima, OFPPT</p>
-        <p>Bases du développement web : HTML, CSS, PHP, MySQL et algorithmique.</p>
-      </li>
-      <li class="reveal">
-        <span class="when">2024</span>
-        <h3>Baccalauréat Sciences Physiques (PC)</h3>
-        <p class="where">Lycée Riad les Nobles · Casablanca</p>
+
+      <li class="row reveal" data-r>
+        <span class="when mono">2024</span>
+        <div class="row-main">
+          <h3>Baccalauréat Sciences Physiques <span class="tag mono">PC</span></h3>
+          <p class="where">Lycée Riad les Nobles · Casablanca</p>
+        </div>
+        <span class="row-num mono">04</span>
       </li>
     </ol>
   </section>
 
-  <section class="section" id="projet">
-    <div class="section-head reveal">
-      <span class="eyebrow">04 — Projet</span>
-      <h2>Wassel, la plateforme de recrutement qui comprend le contexte.</h2>
+  <section class="band" id="projet">
+    <div class="sec-head reveal" data-r>
+      <span class="idx mono">04</span>
+      <h2 class="sec-title">Projet</h2>
+      <span class="rule" aria-hidden="true"></span>
     </div>
 
-    <article class="project reveal" id="tilt">
-      <div class="project-visual" aria-hidden="true">
-        <div class="terminal">
-          <div class="terminal-bar"><i></i><i></i><i></i><span>wassel — recruitment.ai</span></div>
-          <pre><code><span class="c-key">const</span> candidat = <span class="c-key">await</span> matching.scan({
-  poste: <span class="c-str">"Développeur Web Full Stack"</span>,
-  cv: candidat.cv,
-  securite: { validation: <span class="c-str">true</span>, rbac: <span class="c-str">true</span> }
-});
-
-<span class="c-cmt">// 12 profils pertinents · score moyen 87%</span>
-<span class="c-cmt">// temps de tri divisé par 4</span></code></pre>
-        </div>
+    <article class="project reveal" data-r>
+      <div class="project-top">
+        <h3 class="project-title">Wassel</h3>
+        <p class="project-tagline">
+          Plateforme de recrutement<br />assistée par IA
+        </p>
       </div>
-      <div class="project-body">
-        <div class="project-tags">
-          <span class="pill">Intelligence artificielle</span>
-          <span class="pill">Web Full Stack</span>
-          <span class="pill">2026 — en cours</span>
+
+      <div class="project-grid">
+        <div class="project-copy">
+          <p>
+            Conception et développement d'une plateforme qui met en relation recruteurs et candidats : dépôt de
+            candidature, analyse automatique des profils et score de correspondance calculé avec l'IA.
+          </p>
+          <p>
+            Le projet m'a fait traverser toute la chaîne : modélisation UML, schéma MySQL des candidatures,
+            interface responsive, logique métier et intégration du modèle. C'est aussi là que la partie
+            cybersécurité est devenue concrète — valider les entrées, cloisonner les accès recruteur / candidat,
+            ne pas stocker plus de données que nécessaire.
+          </p>
+          <ul class="dash">
+            <li>Modélisation UML et base MySQL des candidatures</li>
+            <li>Parcours de candidature en trois étapes, responsive</li>
+            <li>Score de correspondance candidat / offre</li>
+          </ul>
+          <a class="project-link" href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer">
+            Voir le dépôt GitHub <span aria-hidden="true">↗</span>
+          </a>
         </div>
-        <h3>Wassel</h3>
-        <p>
-          Conception et développement d'une plateforme de recrutement intégrant l'IA : dépôt de candidature,
-          analyse automatique des profils et mise en relation entre recruteurs et candidats.
-        </p>
-        <p>
-          Ce projet m'a permis de mener un produit de bout en bout : modélisation des données, interface,
-          logique métier et intégration de l'IA — avec une attention particulière à la validité et à la protection
-          des données personnelles.
-        </p>
-        <ul class="project-points">
-          <li>Modélisation UML et schéma MySQL des candidatures</li>
-          <li>Interface responsive et parcours de candidature simplifié</li>
-          <li>Score de correspondance assisté par IA</li>
-        </ul>
-        <a class="link-arrow" href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer">
-          Voir sur GitHub <span aria-hidden="true">→</span>
-        </a>
+
+        <dl class="project-meta">
+          <div><dt class="mono">Rôle</dt><dd>Conception &amp; développement</dd></div>
+          <div><dt class="mono">Stack</dt><dd>HTML · CSS · JavaScript · PHP · MySQL</dd></div>
+          <div><dt class="mono">Période</dt><dd>2026 — en cours</dd></div>
+          <div><dt class="mono">Type</dt><dd>Projet de formation</dd></div>
+        </dl>
       </div>
     </article>
   </section>
 
-  <section class="section split">
-    <div class="card reveal">
-      <h3><span class="k">Langues</span></h3>
-      <ul class="langues">
-        <li><span>Arabe</span><em>Langue maternelle</em></li>
-        <li><span>Français</span><em>Courant</em></li>
-        <li><span>Anglais</span><em>Technique</em></li>
-        <li><span>Allemand</span><em>Notions</em></li>
-        <li><span>Espagnol</span><em>Notions</em></li>
+  <section class="band band-split">
+    <div class="col reveal" data-r>
+      <div class="sec-head small">
+        <span class="idx mono">05</span>
+        <h2 class="sec-title">Langues</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <ul class="lines">
+        <li><span>Arabe</span><em class="mono">maternelle</em></li>
+        <li><span>Français</span><em class="mono">courant</em></li>
+        <li><span>Anglais</span><em class="mono">technique</em></li>
+        <li><span>Allemand</span><em class="mono">notions</em></li>
+        <li><span>Espagnol</span><em class="mono">notions</em></li>
       </ul>
     </div>
-    <div class="card reveal">
-      <h3><span class="k">Centres d'intérêt</span></h3>
-      <ul class="interests">
-        <li><strong>Intelligence artificielle</strong><span>Veille, outils, prompting</span></li>
-        <li><strong>Muay thaï</strong><span>Discipline et régularité</span></li>
-        <li><strong>Photographie</strong><span>Cadrage et composition</span></li>
+
+    <div class="col reveal" data-r>
+      <div class="sec-head small">
+        <span class="idx mono">06</span>
+        <h2 class="sec-title">Intérêts</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <ul class="lines">
+        <li><span>Intelligence artificielle</span><em class="mono">veille &amp; prompting</em></li>
+        <li><span>Muay thaï</span><em class="mono">discipline</em></li>
+        <li><span>Photographie</span><em class="mono">cadrage</em></li>
       </ul>
     </div>
   </section>
 
-  <section class="section contact" id="contact">
-    <div class="contact-inner reveal">
-      <span class="eyebrow">05 — Contact</span>
-      <h2>Une équipe, un stage, un projet&nbsp;?</h2>
-      <p>Je réponds vite, je m'adapte vite. Le plus simple reste un email.</p>
-      <a class="mail" href="mailto:Wadiesaidi29@gmail.com">Wadiesaidi29@gmail.com</a>
-      <div class="contact-grid">
-        <a href="tel:+212774565539"><span>Téléphone</span>07 74 56 55 39</a>
-        <a href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer"><span>GitHub</span>wadiesaidi29-dotcom</a>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Sidi+Othmane+Casablanca" target="_blank" rel="noopener noreferrer"><span>Adresse</span>Sidi Othmane, Casablanca</a>
-      </div>
+  <section class="contact" id="contact">
+    <div class="sec-head reveal" data-r>
+      <span class="idx mono">07</span>
+      <h2 class="sec-title">Contact</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+
+    <div class="contact-body">
+      <p class="contact-lede reveal" data-r>
+        Une équipe, un stage, une question technique&nbsp;?<br />
+        Je réponds vite — le plus simple reste un email.
+      </p>
+      <a class="mailto reveal" data-r href="mailto:Wadiesaidi29@gmail.com">
+        <span>Wadiesaidi29@gmail.com</span>
+      </a>
+      <ul class="contact-list reveal" data-r>
+        <li><span class="mono">Téléphone</span><a href="tel:+212774565539">07 74 56 55 39</a></li>
+        <li><span class="mono">GitHub</span><a href="https://github.com/wadiesaidi29-dotcom" target="_blank" rel="noopener noreferrer">wadiesaidi29-dotcom</a></li>
+        <li><span class="mono">Adresse</span>Sidi Othmane, Casablanca</li>
+      </ul>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <p>© <span id="year">2026</span> Wadie Saidi · Sidi Othmane, Casablanca</p>
-  <p class="footer-note">Développé à la main — HTML, CSS, JavaScript.</p>
+  <p class="mono">© <span id="year2">2026</span> Wadie Saidi</p>
+  <p class="mono">HTML · CSS · JavaScript — écrit à la main</p>
 </footer>
 
-<script src="./assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>
