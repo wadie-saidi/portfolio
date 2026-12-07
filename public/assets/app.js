@@ -116,7 +116,7 @@
 
   /* ---------------- Year ---------------- */
   var y = String(new Date().getFullYear());
-  ["year", "year2"].forEach(function (id) {
+  ["year", "year2", "year3"].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.textContent = y;
   });
