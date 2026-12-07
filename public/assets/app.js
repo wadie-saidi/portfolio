@@ -87,7 +87,7 @@
   }
 
   /* ---------------- Scroll progress ---------------- */
-  var bar = document.querySelector(".progress i");
+  var bar = document.querySelector(".scroll-progress i");
   var ticking = false;
 
   function updateProgress() {

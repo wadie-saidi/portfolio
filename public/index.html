@@ -12,11 +12,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/bootstrap.min.css" />
 <link rel="stylesheet" href="/assets/styles.css" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312110f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f2efe9' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
-<div class="progress" id="progress" aria-hidden="true"><i></i></div>
+<div class="scroll-progress" id="progress" aria-hidden="true"><i></i></div>
 
 <header class="topbar">
   <a class="mark" href="#top">
@@ -37,13 +38,13 @@
   <section class="hero">
     <p class="rail mono">Portfolio · <span id="year">2026</span> · Casablanca, MA</p>
 
-    <div class="hero-head">
-      <h1 class="display reveal" data-r>
+    <div class="hero-head row g-0">
+      <h1 class="display reveal col-12 col-sm" data-r>
         <span class="line">Wadie</span>
         <span class="line line-2"><em>Saidi</em><span class="stamp mono">Disponible<br />pour un stage</span></span>
       </h1>
 
-      <figure class="portrait reveal" data-r>
+      <figure class="portrait reveal col-12 col-md-auto" data-r>
         <span class="portrait-frame">
           <img
             src="/assets/portrait.png"
@@ -60,7 +61,8 @@
     </div>
 
     <div class="hero-body">
-      <div class="hero-left reveal" data-r>
+      <div class="row hero-cols">
+      <div class="hero-left reveal col-12 col-lg-7" data-r>
         <p class="role mono">
           <span class="role-label">//</span>
           <span id="typed" aria-hidden="true">Développeur web full stack</span><span class="caret" aria-hidden="true"></span>
@@ -72,12 +74,12 @@
           du JavaScript et du PHP — et à me demander ce qui pourrait casser dedans.
         </p>
         <div class="hero-actions">
-          <a class="btn" href="mailto:Wadiesaidi29@gmail.com">Écrire un email <span aria-hidden="true">→</span></a>
-          <a class="btn btn-line" href="https://github.com/wadie-saidi" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="cta" href="mailto:Wadiesaidi29@gmail.com">Écrire un email <span aria-hidden="true">→</span></a>
+          <a class="cta cta-line" href="https://github.com/wadie-saidi" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
 
-      <dl class="spec reveal" data-r>
+      <dl class="spec reveal col-12 col-lg-5" data-r>
         <div><dt>Statut</dt><dd>Étudiant · 2<sup>e</sup> année</dd></div>
         <div><dt>Filière</dt><dd>Développement Digital<br />Web Full Stack</dd></div>
         <div><dt>École</dt><dd>ISFO Casablanca · OFPPT</dd></div>
@@ -85,6 +87,7 @@
         <div><dt>Recherche</dt><dd>Stage développeur /<br />cybersécurité</dd></div>
         <div><dt>Langues</dt><dd>AR · FR · EN · DE · ES</dd></div>
       </dl>
+      </div>
     </div>
 
     <div class="scroll-cue mono" aria-hidden="true"><span></span>Défiler</div>
@@ -98,10 +101,11 @@
     </div>
 
     <div class="profil">
-      <p class="pull reveal" data-r>
+      <div class="row profil-cols">
+      <p class="pull reveal col-12 col-lg-5" data-r>
         Transformer une idée en outil utilisable — puis vérifier qu'il tient debout.
       </p>
-      <div class="profil-text reveal" data-r>
+      <div class="profil-text reveal col-12 col-lg-7" data-r>
         <p>
           Je suis en deuxième année de Technicien Spécialisé en Développement Digital, option Web Full Stack,
           à l'ISFO Casablanca (OFPPT). Mon intérêt principal est l'intelligence artificielle, mais ce qui me
@@ -119,6 +123,7 @@
           en pratique au sein d'une équipe.
         </p>
       </div>
+      </div>
     </div>
   </section>
 
@@ -129,7 +134,7 @@
       <span class="rule" aria-hidden="true"></span>
     </div>
 
-    <div class="table reveal" data-r role="table" aria-label="Compétences">
+    <div class="skills reveal" data-r role="table" aria-label="Compétences">
       <div class="tr th mono" role="row">
         <span role="columnheader">Domaine</span>
         <span role="columnheader">Technologies</span>
@@ -174,7 +179,7 @@
     </div>
 
     <ol class="rows">
-      <li class="row reveal" data-r>
+      <li class="entry reveal" data-r>
         <span class="when mono">2026 —<br />en cours</span>
         <div class="row-main">
           <h3>TS Développement Digital <span class="tag mono">2<sup>e</sup> année</span></h3>
@@ -184,7 +189,7 @@
         <span class="row-num mono">01</span>
       </li>
 
-      <li class="row reveal" data-r>
+      <li class="entry reveal" data-r>
         <span class="when mono">2025 /<br />2026</span>
         <div class="row-main">
           <h3>Certified Fundamental Cybersecurity Practitioner <span class="tag mono">certification</span></h3>
@@ -194,7 +199,7 @@
         <span class="row-num mono">02</span>
       </li>
 
-      <li class="row reveal" data-r>
+      <li class="entry reveal" data-r>
         <span class="when mono">2024 /<br />2025</span>
         <div class="row-main">
           <h3>TS Développement Digital <span class="tag mono">1<sup>re</sup> année</span></h3>
@@ -204,7 +209,7 @@
         <span class="row-num mono">03</span>
       </li>
 
-      <li class="row reveal" data-r>
+      <li class="entry reveal" data-r>
         <span class="when mono">2024</span>
         <div class="row-main">
           <h3>Baccalauréat Sciences Physiques <span class="tag mono">PC</span></h3>
@@ -231,7 +236,8 @@
       </div>
 
       <div class="project-grid">
-        <div class="project-copy">
+        <div class="row project-cols">
+        <div class="project-copy col-12 col-lg-8">
           <p>
             Conception et développement d'une plateforme qui met en relation recruteurs et candidats : dépôt de
             candidature, analyse automatique des profils et score de correspondance calculé avec l'IA.
@@ -252,18 +258,20 @@
           </a>
         </div>
 
-        <dl class="project-meta">
+        <dl class="project-meta col-12 col-lg-4">
           <div><dt class="mono">Rôle</dt><dd>Conception &amp; développement</dd></div>
           <div><dt class="mono">Stack</dt><dd>HTML · CSS · JavaScript · PHP · MySQL</dd></div>
           <div><dt class="mono">Période</dt><dd>2026 — en cours</dd></div>
           <div><dt class="mono">Type</dt><dd>Projet de formation</dd></div>
         </dl>
+        </div>
       </div>
     </article>
   </section>
 
   <section class="band band-split">
-    <div class="col reveal" data-r>
+    <div class="row split-cols">
+    <div class="col-12 col-lg-6 reveal" data-r>
       <div class="sec-head small">
         <span class="idx mono">05</span>
         <h2 class="sec-title">Langues</h2>
@@ -278,7 +286,7 @@
       </ul>
     </div>
 
-    <div class="col reveal" data-r>
+    <div class="col-12 col-lg-6 reveal" data-r>
       <div class="sec-head small">
         <span class="idx mono">06</span>
         <h2 class="sec-title">Intérêts</h2>
@@ -289,6 +297,7 @@
         <li><span>Muay thaï</span><em class="mono">discipline</em></li>
         <li><span>Photographie</span><em class="mono">cadrage</em></li>
       </ul>
+    </div>
     </div>
   </section>
 
