@@ -331,5 +331,63 @@
 </footer>
 
 <script src="/assets/app.js" defer></script>
+
+<script>
+  /* Filet de sécurité — version 1 "standard", figée dans /v1/.
+     Si le CSS ne s'applique pas, si le contenu principal manque ou si
+     app.js n'a pas tourné, on bascule une seule fois sur /v1/.
+     ?v1 (ou ?v1=1) force la version standard. */
+  (function () {
+    var FALLBACK = "/v1/";
+    var KEY = "ws-fallback";
+    var left = false;
+
+    function go() {
+      if (left) return;
+      left = true;
+      try {
+        if (sessionStorage.getItem(KEY) === "1") return;
+        sessionStorage.setItem(KEY, "1");
+      } catch (e) {}
+      location.replace(FALLBACK);
+    }
+
+    if (/[?&]v1(?:=|&|$)/.test(location.search)) {
+      location.replace(FALLBACK);
+      return;
+    }
+
+    /* ressources (CSS / JS) qui ne chargent pas */
+    window.addEventListener(
+      "error",
+      function (e) {
+        var t = e && e.target;
+        if (t && t.tagName && (t.tagName === "LINK" || t.tagName === "SCRIPT")) go();
+      },
+      true
+    );
+
+    /* le CSS maison a-t-il été appliqué ? */
+    function cssLoaded() {
+      try {
+        return Array.prototype.some.call(document.styleSheets, function (s) {
+          return /styles\.css/.test(s.href || "") && s.cssRules && s.cssRules.length > 0;
+        });
+      } catch (e) {
+        return true;
+      }
+    }
+
+    /* vérification à la fin du chargement */
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        var h1 = document.querySelector("h1");
+        var content = h1 && h1.textContent.trim().length > 2;
+        var scripted = document.documentElement.dataset.app === "ready";
+        if (!content || !cssLoaded() || !scripted) go();
+      }, 0);
+    });
+  })();
+</script>
 </body>
 </html>

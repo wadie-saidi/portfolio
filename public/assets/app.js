@@ -120,4 +120,9 @@
     var el = document.getElementById(id);
     if (el) el.textContent = y;
   });
+
+  /* ---------------- Ready flag ---------------- */
+  /* lu par le filet de sécurité (dans index.html) : si ce script n'a pas
+     tourné, la page en ligne est considérée comme cassée. */
+  document.documentElement.dataset.app = "ready";
 })();
